@@ -1,0 +1,32 @@
+# Backend / Maven
+**/target/
+*.class
+*.jar
+
+# Frontend / Node.js
+**/node_modules/
+**/dist/
+**/.vite/
+**/.npm-cache/
+
+# Variaveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDEs e editores
+.idea/
+.vscode/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Arquivos compactados
+*.zip
